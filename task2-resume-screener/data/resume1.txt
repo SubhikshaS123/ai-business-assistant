@@ -1,0 +1,4 @@
+Name: Jeya Kesavan
+Skills: Python, SQL, Excel
+Experience: 3 years
+Education: B.Tech in Computer Science, 2021
